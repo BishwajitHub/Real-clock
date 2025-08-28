@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Watch Time</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <div id="hero">
+        <div id="hero_content">
+            <h1>World's ⌚ Watch</h1>
+            <h2>Click on the time button to watch the time</h2>
+
+            <!-- Live Clock -->
+            <h2 id="currentTime" style="color: yellow; font-size: 2rem; margin-top: 10px;">--:--:--</h2>
+
+            <a href="#Time" class="btn">Time</a>
+        </div>
+    </div>
+
+    <!-- Header Section -->
+    <div id="Header">
+        <nav id="navbar">
+            <h2>Now you are with Bishwajit</h2>
+            <ul>
+                <li><a href="index.html">Home</a> </li>
+                <li><a href="#Calender">Calender</a> </li>
+                <li><a href="#Days">Days</a> </li>
+                <li><a href="#Years">Years</a> </li>
+                <li><a href="#About">About</a> </li>
+            </ul>
+            <div id="Phone">
+                <a href="tel:+919229185137">CONT:+919229185137</a>
+            </div>
+        </nav>
+    </div>
+
+    <!-- JavaScript to Show Time -->
+    <script>
+    function showTime() {
+        let now = new Date();
+        let hours = now.getHours().toString().padStart(2, '0');
+        let minutes = now.getMinutes().toString().padStart(2, '0');
+        let seconds = now.getSeconds().toString().padStart(2, '0');
+        document.getElementById('currentTime').textContent = `${hours}:${minutes}:${seconds}`;
+    }
+
+    // Update every second
+    setInterval(showTime, 1000);
+    showTime();
+    </script>
+
+</body>
+</html>

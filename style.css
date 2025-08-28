@@ -1,0 +1,109 @@
+/* Hero section full screen */
+#hero {
+    background-image: url("time.png");
+    background-size: cover;
+    background-position: center;
+    height: 100vh; /* Full screen height */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* Content box styling */
+#hero_content {
+    background-color: rgba(0, 0, 0, 0.5); /* dark transparent background */
+    padding: 30px;
+    border-radius: 10px;
+}
+
+/* Button styling */
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 25px;
+    background-color: red;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* Button hover */
+#hero_content a:hover {
+    background: navy;
+}
+
+/* Header section */
+#Header {
+    position: absolute;
+    top: 0;
+    width: 100vw;
+    height: 70px;
+    line-height: 70px;
+}
+
+#navbar {
+    display: flex;
+    justify-content: space-around;
+    background: rgba(0,0,0,0.5);
+}
+
+#navbar h2 {
+    color: rgb(255, 0, 212);
+    font-size: 1.8rem;
+    text-shadow: 2px 2px 2px #000;
+    font-family: cursive;
+}
+
+#navbar ul {
+    display: flex;
+}
+
+#navbar ul li {
+    list-style: none;
+    padding: 3px 15px;
+}
+
+#navbar ul li:hover, #Phone a:hover, #mobile_menu ul li:hover {
+    background: navy;
+    cursor: pointer;
+}
+
+#navbar ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 1.1rem;
+}
+
+#Phone a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 0.9rem;
+    padding: 3px 30px 3px 5px;
+    border: 0.2px solid orange;
+}
+
+#mobile_menu {
+    display: none;
+    height: 40px;
+    line-height: 40px;
+    background-color: magenta;
+}
+
+#mobile_menu ul {
+    display: flex;
+    justify-content: center;
+}
+
+#mobile_menu ul li {
+    list-style: none;
+    padding: 0 5px;
+}
+
+#mobile_menu ul li a {
+    text-decoration: none;
+    color: #fff;
+}
